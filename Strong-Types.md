@@ -35,7 +35,7 @@ It is pretty obviously wrong, and most likely would not happen over the course o
 
 Strong typing gets rid of such ambiguities. It uses one of those language features that is meant to be used in a language like C#, the type system. The mental overhead of translating strings and ints into whatever they actually are, usually based on their name, is replaced by the compliler doing a good deal of the checking for you.
 
-Strong types are typically implemented as value objects, as opposed to entities. in other words, they aim to implement value equality as opposed to object equality.
+Strong types are typically implemented as [[value objects|Value-Object]], as opposed to entities. in other words, they aim to implement value equality as opposed to reference equality.
 
 In terms of usage, the point at which simple types gets translated into strong types should occur at the outermost boundaries of an application. Imagining a hexagonal architecture, this translation is happening right at the outer most edges of the hexagon - certainly never in the centre where the domain is.
 
